@@ -99,6 +99,14 @@ Apple News+ decision window closes Oct 8. No failed payments this week.
 Oct 12 (Monday watch): NEW — **Snapchat+ Lens+ $5.99/mo** (confirmed
 Oct 10, trial converts monthly). PriceLabs $34.98 charges Oct 13 (normal).
 No failed payments this week.
+Nov 30 (Monday watch): quiet week for subscriptions — no new
+recurring charges, trials, or failed payments seen in 72h. Money
+movement is all one-off: Costco refunded two orders (1302064337,
+1300492027), Amazon issued a wave of advance refunds on returned KY
+decor (neon signs, frames, serving ware), United refunded the
+canceled JAX/DEN/RNO itinerary (received Nov 27). Still unverified:
+Google One cancellation, Tesla FSD charge, Capital One's flagged
+recurring charge — one statement review clears all three.
 Nov 23 (Monday watch): NEW charge: **AirDNA LLC subscription** (Stripe
 receipt #2911-3677) — add to inventory (STR data tool). Starlink
 $140.00 autopaid Nov 20 (TN cabin). Hospitable $59 paid Nov 17.
@@ -181,6 +189,24 @@ cadences captured yet — appointment-scheduler's first task is to collect them.
 
 ## Changelog
 
+- **2026-11-30 (Monday watch):** CALENDAR CONTRADICTION needs her:
+  **two Louisville itineraries coexist** — a red-eye SFO→ORD (UA 368,
+  Sun 11:30pm) + ORD→Louisville (UA 3477, this morning) AND a Tue
+  itinerary SFO→DEN (UA 540, 1pm) + DEN→Louisville (UA 281, 4:45pm),
+  both updated this morning (likely a rebooking after a cancel). They
+  collide with a FULL SF Monday: 9:40 Spring Fertility ultrasound
+  (Dr. Julia Kim, arrive 9:35, Uber), 10:45 Berkeley Dry Eye w/ Meng
+  Lin at MINOR HALL (so the clinic's reschedule ask apparently kept
+  Nov 30), 11:15 Therapy (overlaps dry-eye), **2pm Valued negotiation
+  call w/ Andrew Smith** (her reschedule note: "in bed with a cold"),
+  3:45 Botox (Larkspur). And with Tuesday SF obligations: Tempur-Pedic
+  mattress delivery at 1931 Filbert (8am–8pm, order B26327E01139),
+  George's heartworm pill 9am (helper declined the invite), **George
+  vet w/ Dr. Pyo Tue 2pm — 48h cancel window already passed**. She
+  must pick a city and cancel the rest. STR: Thomas Karadimas at
+  Firefly thru Dec 1, departure clean booked. KY decor purge: mass
+  Amazon returns refunded; Costco refunded 2 orders. Monday watch:
+  no new subscriptions or failed payments (appendix updated).
 - **2026-11-27:** Travel plan RESOLVED: the UA Jacksonville/Denver/Reno
   itinerary was refunded (United refund email) — actual plan is
   **Breeze MX 229 SFO → Louisville today 11:54am (conf Z4MJHV, check-in
