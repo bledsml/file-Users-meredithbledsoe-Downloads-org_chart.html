@@ -189,6 +189,25 @@ cadences captured yet — appointment-scheduler's first task is to collect them.
 
 ## Changelog
 
+- **2026-12-01:** **ANTHROPIC IS RECRUITING HER**: hjbubar@anthropic.com
+  sent "Interview with Anthropic" + "Next Steps with Anthropic," and
+  ModernLoop issued a candidate-portal access code — a second live
+  process alongside Netflix (explains her "anthropic resumes" note).
+  Travel resolved: TODAY she flies **UA 1479 SFO→Denver, then
+  Denver→Louisville landing 2:17pm ET** (United conf I8ND0D, Chase
+  Trip 1032806788); back WEDNESDAY via SDF→ORD (UA 5252) → ORD→SFO
+  (UA 215). Stale itineraries (Sun red-eye ORD leg, 1pm UA 540/281)
+  still litter the calendar — ignore/delete. ORPHANED SF OBLIGATIONS
+  TODAY while she's in transit: Tempur-Pedic mattress delivery 8am–8pm
+  at 1931 Filbert, George's heartworm pill 9am (helper declined),
+  **George's 2pm vet w/ Dr. Pyo (cancel window passed — fee likely)**,
+  9am Andrew Quillen call (she's mid-flight). Wednesday also clashes:
+  11:15 Wafa Malik (Emeryville) + 1:30 Rising Star vs being in
+  Louisville until evening. Paid: Andrew Quillen coaching (Stripe
+  #1409-6631), Botox invoice 00849813. GEICO scheduled auto-policy
+  payment (insurance restart progressing). Natalie sent "Flipper Lens"
+  vision-therapy info. Her note: print Wayfair chair/delta-box returns
+  from Chris + golf-simulator returns. Claude Dispatch retires Dec 7.
 - **2026-11-30 (Monday watch):** CALENDAR CONTRADICTION needs her:
   **two Louisville itineraries coexist** — a red-eye SFO→ORD (UA 368,
   Sun 11:30pm) + ORD→Louisville (UA 3477, this morning) AND a Tue
