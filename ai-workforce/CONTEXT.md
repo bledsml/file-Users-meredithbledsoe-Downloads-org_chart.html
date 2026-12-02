@@ -189,6 +189,23 @@ cadences captured yet — appointment-scheduler's first task is to collect them.
 
 ## Changelog
 
+- **2026-12-02:** TWO return itineraries on calendar again: tonight
+  SDF→ORD (UA 5252, 5:40pm ET) → ORD→SFO (UA 215) AND a Thursday-
+  morning routing SDF→ORD (UA 3653, 9am ET) → ORD→SFO (UA 2425,
+  arrives ~1:15pm PT) added/updated overnight — confirm in the United
+  app which one is live. Peter Hughes wrote AGAIN on the Netflix
+  thread (Dec 2) — read + reply; Tim Anderson meeting status still
+  unconfirmed in inbox. Vision therapy: today's Wafa Malik + Rising
+  Star sessions are off the calendar, and BOTH providers sent urgent
+  reschedule emails ("URGENT PT RESCHEDULE NEEDED," "RESCHEDULE VISION
+  PT") — she owes both new times. Dr. Shumaker requested the Vevye Rx.
+  UCSF MyChart: card will be charged Dec 4. Venmo $682.50 to Lori
+  Yates. QEEQ rental car in Louisville confirmed (#72314431). Andrew
+  Quillen's "Our Next Steps" now sent 3x — awaiting her reply.
+  Thursday is stacked: possible 1:15pm landing, 3:30 **Kelleher call
+  (Emily H + Jen)**, Dan Shipper webinar 2pm, Memo 4:30, **Opera Night
+  black tie at U Club w/ Amy 5:30** ($190, champagne 6pm). Firefly
+  departure clean runs today.
 - **2026-12-01:** **ANTHROPIC IS RECRUITING HER**: hjbubar@anthropic.com
   sent "Interview with Anthropic" + "Next Steps with Anthropic," and
   ModernLoop issued a candidate-portal access code — a second live
