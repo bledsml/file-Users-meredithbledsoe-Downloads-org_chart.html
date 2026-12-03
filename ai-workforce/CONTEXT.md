@@ -189,6 +189,21 @@ cadences captured yet — appointment-scheduler's first task is to collect them.
 
 ## Changelog
 
+- **2026-12-03:** Return settled: **UA 3653 SDF→ORD (9am ET, conf
+  J6J028, seat 9B) → UA 2425 ORD→SFO, lands 1:15pm PT** (40-min ORD
+  connection; last night at Fairfield Louisville Airport). Landing
+  collides with the 1:15 M/M call; afternoon runs 2:00 Dan Shipper
+  webinar → 3:30 **Kelleher call (Emily + Jen)** → 4:30 Memo → 5:30
+  **Opera Night black tie w/ Amy, U Club**. **Alex left a 5-star
+  Firefly review** (both Thanksgiving guests now 5 stars). Vision
+  therapy rebooked: Natalie FRIDAY 12:30 — office still unconfirmed
+  (San Rafael vs Ocean Ave; drive event 11:55). Friday also: 10:45
+  Dr. Cook, **John Summit at Oakland Arena 7pm** (ticket was listed
+  on Ticketmaster — check if it sold before planning to go), UCSF
+  card charge + PG&E $173.88 autopay hit Dec 4. Costco refunded
+  1336766829; Lowe's KY order delayed; decor-return refunds still
+  streaming in. Netflix/Anthropic threads: no new mail in 24h —
+  Tim Anderson confirm + ModernLoop slots still open flags.
 - **2026-12-02:** TWO return itineraries on calendar again: tonight
   SDF→ORD (UA 5252, 5:40pm ET) → ORD→SFO (UA 215) AND a Thursday-
   morning routing SDF→ORD (UA 3653, 9am ET) → ORD→SFO (UA 2425,
