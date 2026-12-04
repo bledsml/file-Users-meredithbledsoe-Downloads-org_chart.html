@@ -189,6 +189,21 @@ cadences captured yet — appointment-scheduler's first task is to collect them.
 
 ## Changelog
 
+- **2026-12-04:** **1931 Filbert: property manager served a "Notice of
+  Change — Terms of Tenancy"** for 1929–1931 Filbert (bcc'd to her) —
+  read it, likely rent/rules change; respond within any stated window.
+  **Netflix: NEW coordinator Diana Chavez emailed** on the thread (cc
+  Peter) — likely rebooking Tim Anderson; reply today. **Kelleher call
+  MOVED to Tue Dec 8, 4–4:45pm** (Emily's "Confirming Zoom" + updated
+  invite). Dr. Cook session converted to Zoom TODAY 10:45–11:45 (Beth
+  Cook fwd "Bledsoe" — tuition/consult doc?). It squeezes the 11:55
+  drive to 12:30 vision therapy w/ Natalie — **office STILL
+  unconfirmed** (San Rafael vs Ocean Ave). Airbnb: Tammy checked out —
+  **2 guest reviews now owed**. Wayfair refund issued (chair saga
+  nearly closed). Andrew Quillen: 4th "Our Next Steps" nudge + call
+  booked SAT 12pm PT. John Summit tonight 7pm Oakland — ticket still
+  listed; decide go vs sell. HealthEquity card transaction posted;
+  WSJ renewal paid via Amazon.
 - **2026-12-03:** Return settled: **UA 3653 SDF→ORD (9am ET, conf
   J6J028, seat 9B) → UA 2425 ORD→SFO, lands 1:15pm PT** (40-min ORD
   connection; last night at Fairfield Louisville Airport). Landing
