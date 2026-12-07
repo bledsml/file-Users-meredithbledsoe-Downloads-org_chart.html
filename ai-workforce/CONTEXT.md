@@ -99,6 +99,15 @@ Apple News+ decision window closes Oct 8. No failed payments this week.
 Oct 12 (Monday watch): NEW — **Snapchat+ Lens+ $5.99/mo** (confirmed
 Oct 10, trial converts monthly). PriceLabs $34.98 charges Oct 13 (normal).
 No failed payments this week.
+Dec 7 (Monday watch): another quiet subscription week — no new
+recurring charges, trials converting, or failed payments in 72h.
+One-offs: Costco refunded order 1327654617 (the Kindle-era return);
+Fullscript supplement orders; **Blessed Cleaning invoice reminder —
+payment DUE** (QuickBooks). Vendors circling Firefly: pest-control
+rate question (Jimmie the Bug Man), a POOL PROPOSAL from STR Revenue
+Builders, Marque Media marketing pitch — all awaiting her call.
+Still unverified: Google One cancellation, Tesla FSD charge, Capital
+One's flagged recurring charge.
 Nov 30 (Monday watch): quiet week for subscriptions — no new
 recurring charges, trials, or failed payments seen in 72h. Money
 movement is all one-off: Costco refunded two orders (1302064337,
@@ -189,6 +198,20 @@ cadences captured yet — appointment-scheduler's first task is to collect them.
 
 ## Changelog
 
+- **2026-12-07 (Monday watch):** **ANTHROPIC RECRUITER SCREEN TODAY
+  2:30–2:55pm PT — Holden Bubar, Google Meet** (invite on calendar;
+  NDA signed and acknowledged; ModernLoop reminder sent; no-show
+  protocol in invite). **HARD CONFLICT at 11am: Tesla Collision San
+  Rafael appt (rescheduled from Nov 11, VIN …051864) vs 11:15 Wafa
+  Malik in Emeryville** — opposite sides of the Bay; one must move.
+  Day also holds 8:15 George walk + practice, 9:00 Andrew Quillen
+  call, 10:30 drive. Netflix: Peter replied again (Diana Chavez
+  thread) — read/reply. STR vendor stack: pest-control rate question,
+  **pool proposal (STR Revenue Builders)**, Marque Media pitch,
+  Blessed Cleaning invoice DUE, Enrich messages. Tomorrow Tue: 8:30
+  acupuncture, 10:50 Renew PT, 1:30 UC Berkeley Optometry (clinic
+  unconfirmed — check MyChart), **4:00 Kelleher call**, 6:00 book
+  club (HoF Game Room). Monday watch: quiet week, appendix updated.
 - **2026-12-04:** **1931 Filbert: property manager served a "Notice of
   Change — Terms of Tenancy"** for 1929–1931 Filbert (bcc'd to her) —
   read it, likely rent/rules change; respond within any stated window.
