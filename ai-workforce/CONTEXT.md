@@ -198,6 +198,26 @@ cadences captured yet — appointment-scheduler's first task is to collect them.
 
 ## Changelog
 
+- **2026-12-08:** **ANTHROPIC SENT A TAKE-HOME TEST** (Holden, cc T.
+  Schauer) — find the deadline and schedule time; yesterday's recruiter
+  screen had moved to 3:00–3:25pm. **Netflix OFFICIAL INVITES landed**:
+  Fri Dec 11 2:00 (Tim) + Fri Dec 11 4:30 (likely Anjali Norwood —
+  NEW), Mon Dec 14 10:30 (Akanksha), Tue Dec 15 2:00 (Peter) + 3:00
+  (Michelle Resnick) — plus a "please confirm" email; accept all +
+  book Peter's prep call. **Airbnb guest-side PAYMENT FAILED: "The
+  Verdant | 6BR Pool Escape near Design District" — action required**
+  or the reservation drops (likely the LA Jan 27 trip). **Homesite
+  home-insurance payment due soon** (standing flag — pay). Capital One
+  flagged the recurring charge AGAIN. Berkeley: Dec 16 binocular-
+  vision appt cancellation email. Today is procedure day: pain meds
+  7am/12pm, 8:30 acupuncture, **1:45 IPL at Berkeley (no eye makeup,
+  $45 late-cancel)** — the 2:30 Costco/HomeGoods + 3:30 Corte Madera
+  returns can't fit around it; 4:00 Kelleher Zoom from the car, 4:45
+  Botox touch-up Larkspur, 6:00 book club. Tomorrow TRIPLE-BOOKED 9am:
+  dental (Marina Tooth Fairy) vs Tenex Claude Code workshop 9–12 vs
+  9:15 QBR; 1:30 Dr. Shumaker (office?); 6pm Founder/VC dinner.
+  Groomeer booking LKDPJE; Tesla loaner rental agreement; Enrich Nov
+  report ready.
 - **2026-12-07 (Monday watch):** **ANTHROPIC RECRUITER SCREEN TODAY
   2:30–2:55pm PT — Holden Bubar, Google Meet** (invite on calendar;
   NDA signed and acknowledged; ModernLoop reminder sent; no-show
