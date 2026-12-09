@@ -198,6 +198,24 @@ cadences captured yet — appointment-scheduler's first task is to collect them.
 
 ## Changelog
 
+- **2026-12-09:** Today double-booked at 9am: **dental cleaning (Marina
+  Tooth Fairy 9–10) vs Claude Code Workshop 9–12 (Convene 100
+  Stockton, 40 O'Farrell — Jamie/Tenex sent logistics)**; QBR dropped
+  off today's calendar. Then 1:30 Dr. Shumaker (office STILL
+  unconfirmed), 6pm Founder/VC Dinner @ Pilot (invite unanswered).
+  **Jen (Kelleher) sent "Quick heads-up before our Tuesday meeting"**
+  — pre-read for yesterday's call; check it. Andrew Quillen sent
+  "Update." **Airbnb: Jade inquiry Dec 31–Jan 3 (NYE!)** — respond
+  fast, premium dates. KY/TN vendor invoices: Reliable Pest Control
+  (Dec) + Ridge Valley Heat & Air. **Groomeer booking LKDPJE
+  CANCELED** — George's grooming needs rebooking. Her note: "Move
+  Beverly Hills appt; book acupuncture next week" (acupuncture done —
+  Dr. Drake Thu). Tomorrow stacked + conflicted: 10:00 Andrew call vs
+  10:45 chiro (Supreet Shah, Truspine Waterfront), then 11:30
+  acupuncture Telegraph Hill. Netflix final round starts FRIDAY (2pm
+  Tim, 4:30 second slot); **Anthropic take-home still needs a work
+  block**. Abercrombie password-reset email — hers or phishing, worth
+  a glance. Walmart refunded $38.42; UCSF visit summary posted.
 - **2026-12-08:** **ANTHROPIC SENT A TAKE-HOME TEST** (Holden, cc T.
   Schauer) — find the deadline and schedule time; yesterday's recruiter
   screen had moved to 3:00–3:25pm. **Netflix OFFICIAL INVITES landed**:
