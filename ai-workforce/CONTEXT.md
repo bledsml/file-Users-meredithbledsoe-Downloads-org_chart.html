@@ -198,6 +198,22 @@ cadences captured yet — appointment-scheduler's first task is to collect them.
 
 ## Changelog
 
+- **2026-12-10:** She blocked 9–10am TODAY to **review the Anthropic
+  take-home** + add a payment card in Dr. Laura Woodrow's portal
+  (confirms MONDAY 4:30pm appt; Woodrow's office also messaged via
+  Spruce). Today is wall-to-wall: 10am Andrew Quillen, 11:30
+  acupuncture (Drake, Telegraph Hill), 12:30 chiro (Shah, Waterfront —
+  time corrected, back-to-back), 1:40 Renew PT (squeezes the 1:15
+  call), 3–5 errands (spray tan, brows, Corte Madera Abercrombie
+  pickup + Tempur-Pedic return + Costco UPS drop), 5pm dinner to
+  Brooks & kids. **TOMORROW IS NETFLIX DAY: 2:00 Tim Anderson + 4:30
+  Anjali Norwood (both confirmed w/ Meet links)**; also 8am Grok-bot
+  webinar, 11am Beth Cook, 7:30 David's holiday party — prep window is
+  12–2. New Firefly booking on calendar Dec 11–15. TN vendors: Ridge
+  Valley HVAC asked a question on invoice 73100034 — reply; 865 Lawn
+  Barber payment reminder (still unpaid); Sevier Electric e-bill.
+  Elizabeth Goodwin messaged on LinkedIn. Foulkes supper-club booking
+  confirmed + Season III finale invite.
 - **2026-12-09:** Today double-booked at 9am: **dental cleaning (Marina
   Tooth Fairy 9–10) vs Claude Code Workshop 9–12 (Convene 100
   Stockton, 40 O'Farrell — Jamie/Tenex sent logistics)**; QBR dropped
