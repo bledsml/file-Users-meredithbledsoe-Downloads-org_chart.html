@@ -198,6 +198,24 @@ cadences captured yet — appointment-scheduler's first task is to collect them.
 
 ## Changelog
 
+- **2026-12-11 (Netflix day):** Panel today: **2:00 Tim Anderson, 4:30
+  Anjali Norwood** (Meet links on calendar); brows/nails 2:30–3:30
+  sits between them; David's party 7:30. Morning: 9:30 drive to
+  Burlingame, 11:00 Beth Cook Zoom, note-to-self to move Dr. Cook to
+  Wed/Thu next week. **Rising Star urgently requests Dr. Shumaker's
+  note from Wednesday's visit** — reply. **LegalEASE case submitted**
+  (attorney-matching portal — likely the Filbert tenancy-change
+  notice; watch for attorney match). **Homesite clarified: it's her
+  RENTERS policy renewing soon** — review/pay (closes the ambiguity in
+  the old flag). Real-estate interest widening: jmsahlman email re
+  8040 S Virginia St + Stefanie/Tahoe Property Group checking in on
+  her condo search. New photos of 980 Colonel Cox delivered. Dr.
+  Woodrow portal registered; Monday 4:30 appt confirmed. GHOST EVENT:
+  "Flight to Toronto (UA 8405)" tomorrow 1:35am from Vienna — auto-
+  parsed from a forwarded email, not her trip; safe to delete.
+  Tomorrow: Ho-Ho-Holiday Party 6:30pm, Hi Dive Bar (Paperless Post
+  update received). Pawington pitching holiday daycare — George's
+  Christmas boarding still unbooked.
 - **2026-12-10:** She blocked 9–10am TODAY to **review the Anthropic
   take-home** + add a payment card in Dr. Laura Woodrow's portal
   (confirms MONDAY 4:30pm appt; Woodrow's office also messaged via
