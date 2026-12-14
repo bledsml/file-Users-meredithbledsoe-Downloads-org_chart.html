@@ -99,6 +99,16 @@ Apple News+ decision window closes Oct 8. No failed payments this week.
 Oct 12 (Monday watch): NEW — **Snapchat+ Lens+ $5.99/mo** (confirmed
 Oct 10, trial converts monthly). PriceLabs $34.98 charges Oct 13 (normal).
 No failed payments this week.
+Dec 14 (Monday watch): **Tesla FSD mystery CLOSED — subscription
+auto-RENEWED Dec 13–Jan 13** (it is active and billing; cancel before
+Jan 13 if unwanted). Premium Connectivity converts from trial today
+as she arranged. Tesla lease $539.27 initiated. TWO NEW subscriptions
+for the inventory: **PriceLabs Dynamic Pricing $34.98/mo** (recurring
+payment succeeded) and **Lovable Labs** (receipt #2883-6504-3375).
+Wells Fargo hid 13-month-inactive Bill Pay payees. No failed
+payments. Still open: Google One cancellation + Capital One's flagged
+recurring charge (possibly the PriceLabs or Lovable charge — one
+statement look settles it).
 Dec 7 (Monday watch): another quiet subscription week — no new
 recurring charges, trials converting, or failed payments in 72h.
 One-offs: Costco refunded order 1327654617 (the Kindle-era return);
@@ -198,6 +208,23 @@ cadences captured yet — appointment-scheduler's first task is to collect them.
 
 ## Changelog
 
+- **2026-12-14 (Monday watch):** Interview-week Monday: **Netflix w/
+  Akanksha Mansukhani 10:30–11:00** (Meet on calendar), then 11:30
+  Emma Lutz (2330 Post — tight after), 2:00 One Medical video visit,
+  4:30 **Dr. Woodrow first visit, Corte Madera** (portal forms need
+  ~45 min BEFOREHAND; comfy clothes, bring orthotics/glasses, no
+  scents), and **Foulkes' VWF black-tie dinner tonight — he says
+  leave the club by ~6**, which collides with Woodrow ending 5:30 in
+  Corte Madera; she must square that. Tomorrow: 10:45 Anthony
+  Mefford, **Netflix finals 2:00 Peter Hughes + 3:00 Michelle
+  Resnick**, 4:15 chiro, 6:00 dinner w/ Emma. Monday watch: FSD
+  renewed (flag closed), Premium Connectivity converts today,
+  PriceLabs $34.98/mo + Lovable = new subscriptions (appendix
+  updated). Regis left a 4-STAR Firefly review w/ mild feedback —
+  consider a host reply. George's grooming REBOOKED: Wed Dec 16 4pm,
+  Burlingame (LNQY7D). Vita Brevis closed till Jan 12 except NYE
+  (extra tickets possible). New Firefly guest stay Dec 14–18 on
+  calendar. She forwarded Sephora/lululemon orders to Jen V.
 - **2026-12-11 (Netflix day):** Panel today: **2:00 Tim Anderson, 4:30
   Anjali Norwood** (Meet links on calendar); brows/nails 2:30–3:30
   sits between them; David's party 7:30. Morning: 9:30 drive to
