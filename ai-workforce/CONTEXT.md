@@ -208,6 +208,25 @@ cadences captured yet — appointment-scheduler's first task is to collect them.
 
 ## Changelog
 
+- **2026-12-15:** NETFLIX FINALS TODAY: **2:00 Peter Hughes + 3:00
+  Michelle Resnick** (links on calendar); day also holds 10:45 Anthony
+  Mefford, 4:15 chiro, 6:00 dinner w/ Emma. **LegalEASE matched her
+  with attorney Justin Hsiang (Case #474753, tenant dispute, 1931
+  Filbert) — he proposes WED 9AM call**; Wed 9:15 QBR conflicts.
+  **Anthropic team screen tomorrow Wed 3:00–3:45 w/ Trevor Schauer**
+  (take-home reviewer; coordinator Makayla Dorsey) — and George's
+  4pm Burlingame grooming right after is a ~40-min drive: impossible;
+  move one. Wed Rising Star slot still unsettled (office offered
+  "later Wednesday"; noon event on calendar; Beth Cook 1:30 also
+  booked). **Anthem denial #3: claim …H1379 (Nov 20)** — three
+  denials now pending appeal review. One Medical: Mon visit canceled,
+  rebooked Thu 2:30. STR: Mandi → Distiller's Estate Dec 17–20
+  (auto-message went out via Hospitable); guest "Donut" checked out —
+  review owed; cabin inspection scheduled at Firefly. Nelnet
+  student-loan statement posted. Starlink Mini freebie claimable by
+  12/20 (Residential Max perk). Her self-note: chiro findings
+  (pelvic rotation, psoas/hip-flexor tightness, talus/calcaneus) —
+  kept minimal here.
 - **2026-12-14 (Monday watch):** Interview-week Monday: **Netflix w/
   Akanksha Mansukhani 10:30–11:00** (Meet on calendar), then 11:30
   Emma Lutz (2330 Post — tight after), 2:00 One Medical video visit,
