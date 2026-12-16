@@ -208,6 +208,26 @@ cadences captured yet — appointment-scheduler's first task is to collect them.
 
 ## Changelog
 
+- **2026-12-16:** **She has STREP THROAT** — emailed Anthropic urgently;
+  Makayla moved the Trevor Schauer screen to **THU Dec 17 12:30–1:15**.
+  Netflix finals also reshuffled to TODAY: **Michelle Resnick 12:00 +
+  Peter Hughes 3:30** (new invites; her HOLD event is now redundant).
+  **REAL FAILED PAYMENT: Liberty Mutual pet insurance — final attempt,
+  act by Dec 26 or George's coverage lapses**; The Economist also
+  wants a payment-method update — same dying card pattern; one card
+  sweep fixes both + the Capital One/Google One mysteries. **Homesite
+  payment due TOMORROW.** DeJoy & Co invoice #87325: **$2,650 due on
+  receipt**. Attorney Justin confirmed a call "11:30 Friday" (wrote
+  11/18 — means Dec 18): call him at 650-933-8285. Vision therapy
+  TODAY 1:30 CONFIRMED San Rafael (Dr. Cook canceled her overlapping
+  1:30). George's 4pm Burlingame grooming still collides with Peter's
+  3:30 call. Thursday is heavy: 8:15 foot care, 10:50 PT (bring new
+  orthotics), **12:30 Anthropic screen**, 2:30 One Medical, Mandi →
+  Distiller's 4pm ET, **6:30 VWF black-tie at French Club** (leave
+  ~6:10; Mike asked what wine to bring — reply). Jacksonville
+  Christmas trip forming: Priceline rental car Dec 21. AppleCare+
+  annual renewed. Claude CA sales tax starts Jan 1 (exemption cert by
+  Dec 18 if applicable).
 - **2026-12-15:** NETFLIX FINALS TODAY: **2:00 Peter Hughes + 3:00
   Michelle Resnick** (links on calendar); day also holds 10:45 Anthony
   Mefford, 4:15 chiro, 6:00 dinner w/ Emma. **LegalEASE matched her
