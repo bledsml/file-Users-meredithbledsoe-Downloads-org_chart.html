@@ -208,6 +208,25 @@ cadences captured yet — appointment-scheduler's first task is to collect them.
 
 ## Changelog
 
+- **2026-12-17:** BIG DAY: **Anthropic team screen 12:30–1:15 (Trevor
+  Schauer) + Netflix FINAL conversation 4:00–4:30 (Peter Hughes,
+  rescheduled from yesterday; agenda confirmed)**. She booked an
+  11:15 "Bills with Claude" block with a checklist that CORRECTS the
+  Homesite flag: **the $1,833 Homesite bill is likely a DUPLICATE —
+  TN cabin already insured w/ Obie (escrow paid $3,169.95); do NOT
+  pay, call Homesite 1-844-621-1035 first** (ties to Heather Price /
+  Rate Insurance email). Also on the list: DeJoy $2,650; 865 Lawn
+  Barber $200 (3rd reminder); Liberty Mutual declined payment AND
+  George is double-insured (MetLife $260.29/mo) — decide which;
+  verify Bay City Paws $96 + Nov SF Water; Ridge Valley PAID; PG&E
+  $373.54 Jan 4, Nelnet $345.99 Jan 5, GEICO renters Jan 11 (auto).
+  VWF black-tie tonight = NOT GOING (told Mike; Saturday still on).
+  Labcorp results ready + provider notes (strep follow-up). Grooming
+  moved AGAIN: Fri 11:00 Burlingame (LJWZ25) — **overlaps Fri 11:30
+  attorney call (Justin Hsiang; demand-letter deadline Dec 31)**.
+  New Firefly booking: Jessie Harteis arrives Dec 21. Dr. Cook moved
+  to Jan 6. Wells Fargo ...5470 statement posted (the card-check
+  moment). Fri night: Atlas Club holiday party, Bar Darling.
 - **2026-12-16:** **She has STREP THROAT** — emailed Anthropic urgently;
   Makayla moved the Trevor Schauer screen to **THU Dec 17 12:30–1:15**.
   Netflix finals also reshuffled to TODAY: **Michelle Resnick 12:00 +
