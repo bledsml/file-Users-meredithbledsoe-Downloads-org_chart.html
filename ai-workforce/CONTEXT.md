@@ -208,6 +208,29 @@ cadences captured yet — appointment-scheduler's first task is to collect them.
 
 ## Changelog
 
+- **2026-12-18:** BOTH interviews from yesterday were RESCHEDULED, neither
+  happened: **Anthropic team screen (Trevor Schauer) → Mon Dec 21
+  2:00–2:45pm PT** (Makayla's updated invite, 7:18am Dec 17); **Netflix
+  final (Peter Hughes) → "circle back first week of January"** — Peter
+  cancelled shortly before the 4pm slot with a dog emergency; Meredith
+  replied graciously same day. Offer timeline slips to January. Today:
+  8:30+9:00 1:1s, 10:30 cleaner + drive to Burlingame, 11:00 George
+  grooming (Pawsitively reminder arrived, LJWZ25), **11:30 attorney call
+  Justin Hsiang (she calls 650-933-8285) — still overlaps grooming**,
+  6:30pm Atlas Club party at Bar Darling. New bookings Dec 17: United
+  flights conf H5PNJV (+ eTicket receipt) and Hertz Nissan Rogue conf
+  L803EEB8077 — looks like the Jacksonville Christmas trip firming up
+  (Priceline rental Dec 21 may now be redundant — verify/cancel one).
+  STR: Taylor checked out of Firefly (departure clean done, review
+  prompt); cabin inspection today; Mandi Page in-house at Distiller's
+  thru Dec 20; Jessie Harteis arrives Firefly Dec 21. $$: Nordstrom
+  $82.61 + Costco $29.31 refunds; ~4 Amazon advance refunds; Bay Area
+  Foot Care $250 paid, receipt in. Apple Business Connect brand
+  rejected (Alternative Names) — resubmit when convenient. PM notice:
+  Christmas tree pickup Jan 4–15. Standing flags unchanged: Liberty
+  Mutual by Dec 26 + MetLife duplication decision, TN tax due Sun Dec
+  20 (file by Mon), Starlink Mini claim by Dec 20, DeJoy $2,650, Lawn
+  Barber $200, demand letter Dec 31.
 - **2026-12-17:** BIG DAY: **Anthropic team screen 12:30–1:15 (Trevor
   Schauer) + Netflix FINAL conversation 4:00–4:30 (Peter Hughes,
   rescheduled from yesterday; agenda confirmed)**. She booked an
