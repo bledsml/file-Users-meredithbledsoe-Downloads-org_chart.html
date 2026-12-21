@@ -99,6 +99,18 @@ Apple News+ decision window closes Oct 8. No failed payments this week.
 Oct 12 (Monday watch): NEW — **Snapchat+ Lens+ $5.99/mo** (confirmed
 Oct 10, trial converts monthly). PriceLabs $34.98 charges Oct 13 (normal).
 No failed payments this week.
+Dec 21 (Monday watch): **Starlink charged $166.00 on Dec 20 (was
+$140/mo)** — statement 12/20–1/19; check what pushed it up (Mini
+service?). **Google One flag CLOSED, replaced: she UPGRADED to Google
+AI Pro (5 TB)** — Google Play charge Dec 19; cancellation is moot,
+new recurring cost in the inventory. Eight Sleep Autopilot renews
+Jan 18 (reminder received). **Economist payment method STILL failing**
+("action needed" again Dec 18). Liberty Mutual fix-by date Dec 26
+unchanged. New one-off bills (not subscriptions): Blessed Cleaning
+invoice 26377011 **$850** (Dec 1–15 cleans), Above All Mechanical
+invoice i6185 (KY, amount in attachment), SFAMC vet invoice 1894361
+(George). Airbnb payout $1,281.02 → MGB checking. No other new
+trials/renewals or failed payments.
 Dec 14 (Monday watch): **Tesla FSD mystery CLOSED — subscription
 auto-RENEWED Dec 13–Jan 13** (it is active and billing; cancel before
 Jan 13 if unwanted). Premium Connectivity converts from trial today
@@ -208,6 +220,29 @@ cadences captured yet — appointment-scheduler's first task is to collect them.
 
 ## Changelog
 
+- **2026-12-21 (Mon):** Big day: **Anthropic Team Screen w/ Trevor
+  Schauer 2:00–2:45pm PT** (meet link in invite; no-show protocol
+  applies). 9:30am Andrew Quillen sync is AT RISK — his 3:24am reply
+  says he's still unwell; Netflix debrief doc requested either way.
+  Weekend recap: attorney call HAPPENED — Justin confirmed LegalEASE
+  coverage; she sent photo exhibits of garage conditions Dec 20 for
+  the demand letter (Dec 31 deadline, on track). **Homesite sent
+  "past due / cancellation" notice Dec 18** — per Dec 17 checklist
+  this is the likely-duplicate TN policy: call 1-844-621-1035, do
+  NOT pay blind. New bills: Blessed Cleaning $850 (inv 26377011),
+  Above All Mechanical i6185 (KY), SFAMC vet inv 1894361; George
+  also has an upcoming appt w/ Dr. Richard Chu (confirmation Dec 18).
+  Travel tomorrow (Dec 22): SFO 1:05pm UA1387 → IAH → JAX lands
+  11:14pm ET (conf H5PNJV, no seat on leg 2); **Hertz pickup on file
+  is 10:30pm ET — before landing; add flight/call 904-741-2151**.
+  George → Amber Dec 22–25 (drop-off time unset). STR: Mandi checked
+  out (Turno clean done + paid); Autumn out of Firefly today, Jessie
+  in tonight, Misty Dec 22–27; NEW booking Keith Moyer Mar 21.
+  Monday watch updated (Starlink $166, Google AI Pro upgrade, Eight
+  Sleep Jan 18, Economist still failing). TN tax was due Sun Dec 20 —
+  FILE TODAY. Starlink Mini claim window (Dec 20) has passed. DMV
+  account password/paperless changes Dec 20 — hers to confirm.
+  Meds (propranolol, escitalopram) arrive today before the trip.
 - **2026-12-18:** BOTH interviews from yesterday were RESCHEDULED, neither
   happened: **Anthropic team screen (Trevor Schauer) → Mon Dec 21
   2:00–2:45pm PT** (Makayla's updated invite, 7:18am Dec 17); **Netflix
