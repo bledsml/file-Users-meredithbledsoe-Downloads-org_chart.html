@@ -220,6 +220,25 @@ cadences captured yet — appointment-scheduler's first task is to collect them.
 
 ## Changelog
 
+- **2026-12-22 (Tue):** TRAVEL DAY — Jacksonville for Christmas. George
+  to Amber (time unset), leave 11am, UA1387 SFO 1:05pm → IAH (54-min
+  connection) → UA2293 lands JAX 11:14pm ET; no seat yet on leg 2.
+  **She contacted Hertz about the late pickup — case ref 37976103
+  opened Dec 21 evening**; reservation still shows 10:30pm ET, so
+  confirm at the Gold counter. No Anthropic word yet after yesterday's
+  Trevor Schauer screen (nothing in 24h scan). Health: UCSF appt
+  scheduled Jan 20 2:20pm; NEW Sutter ENT consult Feb 23 9:20am (Dr.
+  Kambridge Hribar) + unread MHO message. Her "Thanks Dr Chu!" reply
+  BOUNCED (sent to ezyVet no-reply) — clinic never saw it; use
+  clientcare@sfamc.com. STR: Firefly turn complete, Misty in Dec
+  22–27; Autumn + 2 more guests awaiting reviews. Ralph Lauren return
+  credited $140.66; meds delivered before the trip. Two paid expert-
+  consult pitches pending (True North x3, Gaoyi InMail) — her call.
+  Wed Dec 23 (from JAX): QBR WorkUp 9:15am PT, 1:1 3pm, CLOSE OUT
+  4pm (declined). Flags repeated: Liberty Mutual card by FRI Dec 26
+  (mid-trip!), TN tax (due Dec 20 — no filing confirmation seen),
+  demand letter Dec 31, DeJoy $2,650, Lawn Barber $200, Blessed $850,
+  Above All Mechanical i6185, Economist card.
 - **2026-12-21 (Mon):** Big day: **Anthropic Team Screen w/ Trevor
   Schauer 2:00–2:45pm PT** (meet link in invite; no-show protocol
   applies). 9:30am Andrew Quillen sync is AT RISK — his 3:24am reply
