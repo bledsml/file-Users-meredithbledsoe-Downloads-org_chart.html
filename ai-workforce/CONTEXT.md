@@ -220,6 +220,21 @@ cadences captured yet — appointment-scheduler's first task is to collect them.
 
 ## Changelog
 
+- **2026-12-23 (Wed):** She made it to Jacksonville — **Hertz rental
+  agreement received (record 160455212), pickup flag CLOSED**. Zelle
+  $80 to Iurii Navozov from ...5470 Dec 22 evening (flag once: confirm
+  it was hers, likely a vendor). Late-night Etsy gift spree (~9
+  orders; TheNeonDistrict one cancelled, $13.25 refunded). Still NO
+  Anthropic word after Monday's screen. Working remotely today: QBR
+  WorkUp 9:15am PT, 1:1 3pm, CLOSE OUT 4pm (declined). Tomorrow
+  (Christmas Eve): **Sedgwick calls her 8:00am PT / 11am ET**, 1:1s
+  1:15 + 2:45, "Memo Updates Send to LT" 4:30pm PT. North Nelson
+  Water invoice on autopay (no action). Google asking if Inn Shop is
+  open New Year's Day (listing update). Misty settled at Firefly.
+  Flags repeated: **Liberty Mutual by FRI Dec 26**, TN tax (due Dec
+  20 — still no filing confirmation), demand letter Dec 31, DeJoy
+  $2,650, Lawn Barber $200, Blessed $850, Above All i6185, Economist
+  card.
 - **2026-12-22 (Tue):** TRAVEL DAY — Jacksonville for Christmas. George
   to Amber (time unset), leave 11am, UA1387 SFO 1:05pm → IAH (54-min
   connection) → UA2293 lands JAX 11:14pm ET; no seat yet on leg 2.
