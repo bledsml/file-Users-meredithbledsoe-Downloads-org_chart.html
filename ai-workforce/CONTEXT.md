@@ -220,6 +220,25 @@ cadences captured yet — appointment-scheduler's first task is to collect them.
 
 ## Changelog
 
+- **2026-12-24 (Thu, Christmas Eve):** **Heather Price (Rate
+  Insurance) sent the Homesite RENEWAL INVOICE** — her email offers
+  to process a cancellation if the property was sold; this is the
+  opening to resolve the duplicate-TN-policy question (reply to
+  Heather / call Homesite 1-844-621-1035 BEFORE paying). Sedgwick
+  calls today 8:00am PT / 11am ET. Work calls 1:15 + 2:45pm PT, Memo
+  to LT 4:30pm PT. NEW: **COVID vaccine booked Fri Dec 25 7:30pm ET,
+  CVS 1190 Dunn Ave Jacksonville** (bring insurance card + ID). One
+  Medical sent an Rx to Walgreens #03930; Amazon Pharmacy bupropion
+  +2 arrive at home TODAY while she's away (package will sit till
+  the 26th); fluconazole order cancelled at her request. Hertz
+  return on reservation reads Dec 26 10:30pm ET but her plan is
+  9:45am before the 11:43am flight — early return may reprice.
+  Airbnb payout **$2,490.05**; Autumn left 5 stars; 2 reviews owed;
+  Candace at Distiller's Dec 26–29. Firefly turn inspection done.
+  STILL nothing from Anthropic post-screen. Flags: **Liberty Mutual
+  by TOMORROW-ish (Fri Dec 26)**, TN tax unconfirmed, demand letter
+  Dec 31, DeJoy $2,650, Lawn Barber $200, Blessed $850, Above All
+  i6185, Economist card.
 - **2026-12-23 (Wed):** She made it to Jacksonville — **Hertz rental
   agreement received (record 160455212), pickup flag CLOSED**. Zelle
   $80 to Iurii Navozov from ...5470 Dec 22 evening (flag once: confirm
