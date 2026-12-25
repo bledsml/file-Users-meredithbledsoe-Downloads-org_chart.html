@@ -220,6 +220,25 @@ cadences captured yet — appointment-scheduler's first task is to collect them.
 
 ## Changelog
 
+- **2026-12-25 (Fri, Christmas):** Return trip CHANGED — new United
+  receipt Dec 25: now **JAX → Washington-IAD (UA 1304, 11:43am ET) →
+  SFO (UA 2862), landing ~5:50pm PT Sat Dec 26** (was a direct-ish
+  11:43am routing; Hertz return 9:45am ET unchanged). NEW failed
+  payment on the dying card: **OpenSnow $49.99** — joins Liberty
+  Mutual (due TOMORROW Dec 26) and Economist. **Plumbing problem in
+  Jacksonville**: she posted a Thumbtack drain-repair request; Rooter
+  Express of Jax (4.5★) and Superior Plumbing (4.8★) both replied —
+  pick one. Second Zelle to Iurii Navozov ($75 Dec 24, after $80 Dec
+  22) — looks like a regular vendor, treating as hers. Today: 1:1s
+  8:30/9:00 PT (holiday-optional), **COVID vaccine 7:30pm ET CVS
+  1190 Dunn Ave**. STR: Candace → Distiller's Dec 26–29; Stacy →
+  Firefly Dec 27–31; Shane Jan 3–5. SR Electric autopay $245.43
+  posted; Sonic autopay scheduled; bupropion delivered to SF home;
+  Walmart return pickup Mon Dec 28 (forwarded to Jen). George: Amber
+  has him through Dec 25 — pickup on return. Flags: Liberty Mutual
+  Dec 26, TN tax unconfirmed, demand letter Dec 31, DeJoy $2,650,
+  Lawn Barber $200, Blessed $850, Above All i6185, Homesite renewal
+  (call before paying).
 - **2026-12-24 (Thu, Christmas Eve):** **Heather Price (Rate
   Insurance) sent the Homesite RENEWAL INVOICE** — her email offers
   to process a cancellation if the property was sold; this is the
