@@ -99,6 +99,16 @@ Apple News+ decision window closes Oct 8. No failed payments this week.
 Oct 12 (Monday watch): NEW — **Snapchat+ Lens+ $5.99/mo** (confirmed
 Oct 10, trial converts monthly). PriceLabs $34.98 charges Oct 13 (normal).
 No failed payments this week.
+Dec 28 (Monday watch): **OpenSnow $49.99 FAILED Dec 24** (dying-card
+cluster: Liberty Mutual, Economist, OpenSnow). Liberty Mutual's
+fix-by date (Dec 26) has now PASSED with no confirmation either way —
+verify George's coverage didn't lapse. Netflix $19.99 via PayPal Dec
+28 (normal). Target Circle 360 monthly renewed + "renews again soon"
+notice. Apple iCloud receipt Dec 27. Eight Sleep renews Jan 18.
+Coming up: PG&E $373.54 Jan 4, Nelnet $345.99 Jan 5, GEICO renters
+Jan 11, Tesla FSD cancel-by Jan 13. One-offs: Hertz final charges
+in; Zelle $1,297.50 to Charles Wells (Firefly plumbing). Airbnb
+payouts $1,661.27 + $2,490.05 landed this week.
 Dec 21 (Monday watch): **Starlink charged $166.00 on Dec 20 (was
 $140/mo)** — statement 12/20–1/19; check what pushed it up (Mini
 service?). **Google One flag CLOSED, replaced: she UPGRADED to Google
@@ -220,6 +230,26 @@ cadences captured yet — appointment-scheduler's first task is to collect them.
 
 ## Changelog
 
+- **2026-12-28 (Mon):** PLOT TWIST weekend: she did NOT fly home Dec
+  26 — a **plumbing emergency at Firefly** pulled her to Tennessee.
+  Trail: Hertz returned Dec 27 (statement + receipt in); Courtyard
+  Kodak-Sevierville Dec 26 + Courtyard Louisville Airport Dec 27
+  folios; **Zelle $1,297.50 to Charles Wells "Plumbing maintenance
+  at 4325 New Pioneer"** — the drain issue is FIXED and paid. United
+  issued flight credits for the unused Dec 26 legs; new ticket
+  TODAY: **UA 3520 Louisville → Chicago, UA 638 ORD → SFO, lands
+  3:35pm PT**. Then **UCSF video visit 4:15pm PT (Lindsay Orbeta,
+  Sports Med) — she lands 40 min before; join from the car (must be
+  in CA — she will be)**. TN Tax Return reminder event fired today —
+  file on TNTAP. George still with Amber (planned return was the
+  26th) — confirm pickup. Liberty Mutual Dec 26 deadline PASSED, no
+  confirmation — verify coverage. Monday watch updated (OpenSnow
+  failed; Netflix/Target/Apple normal). STR: Misty 5-star; Stacy in
+  Firefly thru Dec 31 (same-day turnover w/ Marshall Williams);
+  Donna → Distiller's Dec 30; payout $1,661.27. Andrew Quillen
+  recovering, re-engaging. Smilin Dogs warns of WhatsApp phishing in
+  their name — don't confirm bookings via WhatsApp. Airbnb new-
+  device login (Chrome/macOS) — hers to confirm.
 - **2026-12-25 (Fri, Christmas):** Return trip CHANGED — new United
   receipt Dec 25: now **JAX → Washington-IAD (UA 1304, 11:43am ET) →
   SFO (UA 2862), landing ~5:50pm PT Sat Dec 26** (was a direct-ish
